@@ -363,3 +363,60 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--primary); outli
 @media (min-width: 800px) {
     .gallery-media-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
+/* Mobile drawer: the shared script sets menu-open on body to reveal the links.
+   Desktop navigation remains visible, and mobile links still work without JS. */
+@media (max-width: 767px) {
+    .js-enabled body.menu-open .site-header nav { display: flex; }
+}
+
+/* Contact hero: the shared brand colors separate the short intro from the form. */
+.contact-hero {
+    padding: clamp(2.75rem, 6vw, 5rem) 1rem;
+    text-align: center;
+    background: linear-gradient(120deg, #eef4ff, var(--background) 65%, #fff7d7);
+}
+.contact-hero p:last-child { margin-bottom: 0; }
+
+/* Form and details cards: a fluid width fits phones while limiting line length. */
+.contact-panel {
+    width: min(calc(100% - 2rem), 47rem);
+    margin: clamp(1.25rem, 4vw, 2.5rem) auto;
+    padding: clamp(1rem, 4vw, 2rem);
+    border: 1px solid #c7d8ef;
+    border-radius: 1rem;
+    background: var(--surface);
+}
+
+/* Field layout: stacking labels and controls keeps their connection clear. */
+.contact-form { display: grid; gap: 1.15rem; }
+.contact-field { display: grid; gap: 0.35rem; min-width: 0; }
+.contact-field label { font-weight: 700; }
+.contact-field label span, .contact-field p { font-weight: 400; font-size: 0.95rem; margin: 0; }
+
+/* Controls: large touch targets and a visible focus outline aid keyboard and phone users. */
+.contact-field input, .contact-field textarea {
+    width: 100%;
+    min-height: 2.75rem;
+    padding: 0.55rem 0.75rem;
+    border: 1px solid #657892;
+    border-radius: 0.45rem;
+    background: var(--surface);
+    color: var(--text);
+    font: inherit;
+}
+.contact-field textarea { resize: vertical; }
+.contact-field :is(input, textarea):focus-visible {
+    outline: 3px solid var(--primary);
+    outline-offset: 2px;
+}
+.contact-form button { justify-self: start; min-height: 2.75rem; font: inherit; font-weight: 700; cursor: pointer; }
+
+/* Business links: allow long emails to wrap and keep external links easy to scan. */
+.contact-details address {
+    display: grid;
+    justify-items: start;
+    gap: 0.2rem;
+    font-style: normal;
+    overflow-wrap: anywhere;
+}
+.contact-links { display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; list-style: none; margin: 1rem 0 0; padding: 0; }

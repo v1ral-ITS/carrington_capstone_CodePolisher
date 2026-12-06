@@ -15,31 +15,93 @@
     <a class="skip-link" href="#main-content">Skip to main content</a>
 <!-- Shared sticky header: keeps the brand and navigation available while scrolling. The same links on every page make the site predictable. -->
 <header class="site-header">
-    <!-- Placeholder logo: the circle and text identify the brand; linking it home gives visitors a familiar way back. -->
+    <!-- Hand-written CodePolisher / ITS crest SVG is shared across all five pages and saved at img/logo.svg. -->
     <a class="brand" href="index.html" aria-label="CodePolisher home">
-        <svg width="204" height="42" viewBox="0 0 204 42" aria-hidden="true" focusable="false">
-            <circle cx="21" cy="21" r="19" fill="#0b3d91"/>
-            <text x="21" y="27" text-anchor="middle" fill="white" font-size="17" font-weight="700">CP</text>
-            <text x="49" y="27" fill="#0b3d91" font-size="20" font-weight="700">CodePolisher</text>
+        <svg width="278" height="58" viewBox="0 0 278 58" aria-hidden="true" focusable="false">
+          <title id="brand-logo-title">CodePolisher by ImPerial TeK Solutions: crowned circuit emblem and wordmark</title>
+          <!-- Five hand-coded shape types: rect, circle, polygon, path, and text. -->
+          <rect x="1" y="1" width="56" height="56" rx="13" fill="#0b284f"/>
+          <circle cx="29" cy="31" r="21" fill="none" stroke="#d4a92d" stroke-width="1.6"/>
+          <circle cx="29" cy="31" r="16.6" fill="none" stroke="#92bcdd" stroke-width="1.25"/>
+          <polygon points="17,17 21,20 24,14 29,19 34,14 37,20 41,17 39,25 19,25" fill="#f0c419"/>
+          <path d="M19 29 V37 L26 44 M39 29 V37 L32 44 M29 27 V44 M21 32 H37 M17 39 H41" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="19" cy="29" r="2.2" fill="#92bcdd"/>
+          <circle cx="39" cy="29" r="2.2" fill="#92bcdd"/>
+          <circle cx="29" cy="44" r="2.2" fill="#f0c419"/>
+          <text x="68" y="28" fill="#0b3d91" font-size="23.5" font-weight="700" font-family="Space Grotesk, Inter, Arial, sans-serif" letter-spacing="-1">Code<tspan fill="#1f2933">Polisher</tspan></text>
+          <text x="69" y="44.5" fill="#465871" font-size="8.25" font-weight="700" font-family="Inter, Arial, sans-serif" letter-spacing="1.15">BY IMPERIAL TEK SOLUTIONS</text>
         </svg>
     </a>
     <!-- Mobile menu control: aria-expanded tells assistive technology whether navigation is open. JavaScript toggles the menu on small screens. -->
-    <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Toggle navigation">☰</button>
+    <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Toggle navigation">&#9776;</button>
     <!-- Shared navigation: relative filenames keep all five pages connected, including when the folder is opened locally. -->
     <nav id="site-nav" aria-label="Main navigation">
         <a href="index.html">Home</a>
         <a href="about.html">About</a>
         <a href="services.html">Services</a>
         <a href="gallery.html">Gallery</a>
-        <a href="contact.html">Contact</a>
+        <a href="contact.html" aria-current="page">Contact</a>
     </nav>
 </header>
-<!-- Placeholder main: reserves this page for a later capstone milestone. A meaningful heading confirms that the navigation link works. -->
-<main id="main-content" class="placeholder">
-    <h1>Contact</h1>
-    <p>This page will be completed in a later capstone assignment.</p>
+<!-- Contact content: visitors can send a project inquiry or use the business links below. -->
+<main id="main-content">
+    <!-- Hero: one heading identifies the page and the intro tells visitors what to ask about. -->
+    <section class="contact-hero" aria-labelledby="contact-title">
+        <p class="eyebrow">IMPERIAL TEK SOLUTIONS / CONTACT</p>
+        <h1 id="contact-title">Let's talk about your project</h1>
+        <p>Tell me what you want to automate, build, or run locally.</p>
+    </section>
+
+    <!-- Form card: a plain HTML POST sends valid inquiries to Formspree without JavaScript. -->
+    <section class="contact-panel" aria-labelledby="contact-form-title">
+        <h2 id="contact-form-title">Send a message</h2>
+        <p>All fields are required except Subject.</p>
+        <form class="contact-form" id="contact-form" action="https://formspree.io/f/xaejyael" method="post">
+            <!-- The label's for value matches the input's id; autocomplete helps fill in your name. -->
+            <div class="contact-field">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" autocomplete="name" required>
+            </div>
+            <!-- The email type checks basic email format and Formspree uses this field for replies. -->
+            <div class="contact-field">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" autocomplete="email" required>
+            </div>
+            <!-- Subject gives the inquiry a short title; leaving it blank won't block the form. -->
+            <div class="contact-field">
+                <label for="subject">Subject <span>(optional)</span></label>
+                <input type="text" id="subject" name="subject">
+            </div>
+            <!-- The help text explains the 10-character minimum enforced by the browser. -->
+            <div class="contact-field">
+                <label for="message">Message</label>
+                <p id="contact-message-hint">Use at least 10 characters. Don't include passwords or API keys.</p>
+                <textarea id="message" name="message" rows="6" minlength="10" aria-describedby="contact-message-hint" required></textarea>
+            </div>
+            <!-- Submit runs native validation and lets Formspree show its built-in confirmation. -->
+            <button class="button button-accent" type="submit">Send message</button>
+        </form>
+    </section>
+
+    <!-- Direct contact: address identifies the site owner's contact information, not a private location. -->
+    <section class="contact-panel contact-details" aria-labelledby="contact-details-title">
+        <h2 id="contact-details-title">Other ways to reach me</h2>
+        <address>
+            <strong>Barry A. Carrington</strong>
+            <span>ImPerial TeK Solutions</span>
+            <!-- mailto and tel open the visitor's email or phone app. -->
+            <a href="mailto:ITSolutions_MGNT@proton.me">ITSolutions_MGNT@proton.me</a>
+            <a href="mailto:ImPerialTeKSolutions@outlook.com">ImPerialTeKSolutions@outlook.com</a>
+            <a href="tel:+18049999215">(804) 999-9215</a>
+        </address>
+        <!-- The website and GitHub profile give visitors a way to see my work. -->
+        <ul class="contact-links">
+            <li><a href="https://codepolisher.app">CodePolisher</a></li>
+            <li><a href="https://github.com/v1ral-ITS">GitHub</a></li>
+        </ul>
+    </section>
 </main>
-<!-- Shared footer: repeats ownership and contact information so visitors can find it from any page. The email is a clearly marked example for the class project. -->
+<!-- Shared footer: keeps ownership and business contact links available on each page. -->
 <footer class="site-footer">
      <div class="footer-brand">
         <img src="img/its-emblem.png" width="70" height="70" alt="ImPerial TeK Solutions metallic crest with a crown above circuit traces.">
@@ -50,7 +112,7 @@
     </div>
     <div class="footer-contact">
         <span class="footer-name">Barry "Bear" Carrington - Founder</span>
-        <a href="mailto:ITSolutions_MGNT@pm.me">ITSolutions_MGNT@pm.me</a>
+        <a href="mailto:ITSolutions_MGNT@proton.me">ITSolutions_MGNT@proton.me</a>
         <a href="https://codepolisher.app/">Visit CodePolisher online</a>
     </div>
     <div class="footer-bottom">

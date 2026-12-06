@@ -1,36 +1,44 @@
-// Shared navigation setup: locate the menu and button after the page loads.
-// Checking both elements prevents errors if the shared markup changes later.
-const menuButton = document.querySelector(".menu-toggle");
-const navigation = document.getElementById("site-nav");
+// Shared navigation: find the toggle and the drawer on each page.
+// If either is missing, the links remain available and the script stops safely.
+(() => {
+    const button = document.querySelector(".menu-toggle");
+    const nav = document.getElementById("site-nav");
+    if (!button || !nav) return;
 
-// Progressive enhancement: only collapse the mobile menu if JavaScript can
-// control it. Without JavaScript, visitors can still access all five links.
-if (menuButton && navigation) {
+    // Only collapse the drawer after the script can open it again.
     document.documentElement.classList.add("js-enabled");
 
-    // Menu interaction: toggle the visible class and communicate the state
-    // with aria-expanded so visual and screen-reader behavior stay in sync.
-    menuButton.addEventListener("click", () => {
-        const isOpen = navigation.classList.toggle("is-open");
-        menuButton.setAttribute("aria-expanded", String(isOpen));
+    // Keep the body state and the screen reader's expanded state in sync.
+    const setOpen = (open) => {
+        document.body.classList.toggle("menu-open", open);
+        button.setAttribute("aria-expanded", String(open));
+    };
+
+    // Each press flips the current state instead of assuming the drawer is closed.
+    button.addEventListener("click", () => {
+        setOpen(button.getAttribute("aria-expanded") !== "true");
     });
 
-    // Escape shortcut: close an open menu and return focus to its control.
-    // This gives keyboard users a predictable way to dismiss navigation.
-    document.addEventListener("keydown", (event) => {
-        if (event.key === "Escape" && navigation.classList.contains("is-open")) {
-            navigation.classList.remove("is-open");
-            menuButton.setAttribute("aria-expanded", "false");
-            menuButton.focus();
-        }
-    });
-
-    // Current-page indicator: compare the filename with each relative link.
-    // aria-current identifies the active page while keeping HTML nav identical.
+    // Close the drawer before following any link. Mark the current page for screen readers.
     const currentPage = location.pathname.split("/").pop() || "index.html";
-    navigation.querySelectorAll("a").forEach((link) => {
+    nav.querySelectorAll("a").forEach((link) => {
+        link.addEventListener("click", () => {
+            // Return focus if the link opens the same page and the drawer hides.
+            if (document.body.classList.contains("menu-open") && link.matches(":focus") && button.getClientRects().length) {
+                button.focus();
+            }
+            setOpen(false);
+        });
         if (link.getAttribute("href") === currentPage) {
             link.setAttribute("aria-current", "page");
         }
     });
-}
+
+    // Escape dismisses an open drawer and puts keyboard focus back on its button.
+    document.addEventListener("keydown", (event) => {
+        if (event.key === "Escape" && document.body.classList.contains("menu-open")) {
+            setOpen(false);
+            button.focus();
+        }
+    });
+})();
