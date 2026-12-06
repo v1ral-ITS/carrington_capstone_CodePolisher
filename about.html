@@ -5,7 +5,7 @@
     <!-- Metadata: UTF-8 supports special characters, viewport enables responsive sizing, and the title identifies the page in browser tabs. -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About | CodePolisher</title>
+    <title>About â€” CodePolisher | ImPerial TeK Solutions</title>
     <!-- Shared stylesheet: one file keeps layout and brand consistent across all five pages. Google Fonts are optional; CSS provides local fallbacks. -->
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap">
     <link rel="stylesheet" href="css/style.css">
@@ -15,16 +15,25 @@
     <a class="skip-link" href="#main-content">Skip to main content</a>
 <!-- Shared sticky header: keeps the brand and navigation available while scrolling. The same links on every page make the site predictable. -->
 <header class="site-header">
-    <!-- Placeholder logo: the circle and text identify the brand; linking it home gives visitors a familiar way back. -->
+    <!-- Hand-written CodePolisher / ITS crest SVG is shared across all five pages and saved at img/logo.svg. -->
     <a class="brand" href="index.html" aria-label="CodePolisher home">
-        <svg width="204" height="42" viewBox="0 0 204 42" aria-hidden="true" focusable="false">
-            <circle cx="21" cy="21" r="19" fill="#0b3d91"/>
-            <text x="21" y="27" text-anchor="middle" fill="white" font-size="17" font-weight="700">CP</text>
-            <text x="49" y="27" fill="#0b3d91" font-size="20" font-weight="700">CodePolisher</text>
+        <svg width="278" height="58" viewBox="0 0 278 58" role="img" aria-labelledby="brand-logo-title">
+          <title id="brand-logo-title">CodePolisher by ImPerial TeK Solutions: crowned circuit emblem and wordmark</title>
+          <!-- Five hand-coded shape types: rect, circle, polygon, path, and text. -->
+          <rect x="1" y="1" width="56" height="56" rx="13" fill="#0b284f"/>
+          <circle cx="29" cy="31" r="21" fill="none" stroke="#d4a92d" stroke-width="1.6"/>
+          <circle cx="29" cy="31" r="16.6" fill="none" stroke="#92bcdd" stroke-width="1.25"/>
+          <polygon points="17,17 21,20 24,14 29,19 34,14 37,20 41,17 39,25 19,25" fill="#f0c419"/>
+          <path d="M19 29 V37 L26 44 M39 29 V37 L32 44 M29 27 V44 M21 32 H37 M17 39 H41" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="19" cy="29" r="2.2" fill="#92bcdd"/>
+          <circle cx="39" cy="29" r="2.2" fill="#92bcdd"/>
+          <circle cx="29" cy="44" r="2.2" fill="#f0c419"/>
+          <text x="68" y="28" fill="#0b3d91" font-size="23.5" font-weight="700" font-family="Space Grotesk, Inter, Arial, sans-serif" letter-spacing="-1">Code<tspan fill="#1f2933">Polisher</tspan></text>
+          <text x="69" y="44.5" fill="#465871" font-size="8.25" font-weight="700" font-family="Inter, Arial, sans-serif" letter-spacing="1.15">BY IMPERIAL TEK SOLUTIONS</text>
         </svg>
     </a>
     <!-- Mobile menu control: aria-expanded tells assistive technology whether navigation is open. JavaScript toggles the menu on small screens. -->
-    <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Toggle navigation">☰</button>
+    <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Toggle navigation">â˜°</button>
     <!-- Shared navigation: relative filenames keep all five pages connected, including when the folder is opened locally. -->
     <nav id="site-nav" aria-label="Main navigation">
         <a href="index.html">Home</a>
@@ -35,14 +44,123 @@
     </nav>
 </header>
 <!-- Placeholder main: reserves this page for a later capstone milestone. A meaningful heading confirms that the navigation link works. -->
-<main id="main-content" class="placeholder">
-    <h1>About</h1>
-    <p>This page will be completed in a later capstone assignment.</p>
+<main id="main-content">
+    <section class="about-hero" aria-labelledby="about-title">
+        <div class="about-hero-inner">
+            <span class="eyebrow">THE PURPOSE BEHIND THE PRODUCT</span>
+            <h1 id="about-title">About</h1>
+            <p>Get to know CodePolisher, the developer behind it, and the ImPerial TeK Solutions values that guide every improvement.</p>
+        </div>
+    </section>
+
+    <div class="about-shell">
+        <section class="about-story" aria-labelledby="story-title">
+            <div class="about-story-copy">
+                <span class="eyebrow">A PRODUCT OF IMPERIAL TEK SOLUTIONS</span>
+                <h2 id="story-title">Built from real-world problem solving.</h2>
+                <p>CodePolisher grew from a simple idea: software can work and still be difficult to read, improve, or maintain. Developers deserve tools that help them understand <em>why</em> a change matters, not just tools that suggest another change.</p>
+                <p>Created by <strong>Barry â€œBearâ€ Carrington</strong> under <strong>ImPerial TeK Solutions (ITSolutions)</strong>, CodePolisher brings together experience in Bash scripting, Linux automation, cross-platform development, and the practical work of making complicated systems easier to use.</p>
+                <p>Our goal is to make code review more approachable, whether you're learning a new language, maintaining an existing project, or preparing something new to share.</p>
+                <aside class="mission-aside" aria-label="Our mission">
+                    <strong>Our mission</strong>
+                    <p>Innovating technology with precision and integrity. That means giving developers practical insights and clearer code while keeping them in control of the decisions.</p>
+                </aside>
+            </div>
+            <figure class="about-story-visual">
+                <img src="img/about-workbench.svg" width="760" height="560" alt="Illustrated developer workbench showing source code beside a review checklist for readable code, clear reasoning, and human approval.">
+                <figcaption>Thoughtful analysis supports the developer. It does not replace them.</figcaption>
+            </figure>
+        </section>
+
+
+        <!-- Actual company crest from the founder's supplied branding, separate from the hand-coded course SVG. -->
+        <section class="about-founder" aria-labelledby="founder-title">
+            <div class="founder-emblem">
+                <img src="img/its-emblem.png" width="299" height="299" alt="ImPerial TeK Solutions circular silver-and-blue emblem with a crown over a branching circuit-board monogram.">
+                <span class="founder-emblem-caption">THE COMPANY BEHIND THE CODE</span>
+            </div>
+            <div class="founder-bio">
+                <span class="eyebrow founder-eyebrow">MEET THE FOUNDER</span>
+                <h2 id="founder-title">Barry â€œBearâ€ Carrington</h2>
+                <p class="founder-role">Founder Â· ImPerial TeK Solutions (ITSolutions)</p>
+                <p>I built CodePolisher around something I care about: developer tools should help people understand and improve their own work, not bury them in vague suggestions.</p>
+                <p>My work spans scripts, Linux and Windows automation, software tooling, and cross-platform projects. CodePolisher is one part of that larger mission: creating practical solutions that developers can actually use.</p>
+                <div class="founder-links">
+                    <a href="https://codepolisher.app/">Explore the CodePolisher project</a>
+                    <a href="mailto:ITSolutions_MGNT@pm.me">Contact ImPerial TeK Solutions</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="about-values" aria-labelledby="values-title">
+            <div class="section-intro">
+                <span class="eyebrow">WHAT WE BELIEVE</span>
+                <h2 id="values-title">Good software starts with good principles.</h2>
+                <p>Three ideas guide how we approach CodePolisher and every tool we build.</p>
+            </div>
+            <div class="values-grid">
+                <article class="value-card">
+                    <span class="value-icon" aria-hidden="true">
+                        <svg viewBox="0 0 48 48" focusable="false">
+                            <circle cx="24" cy="24" r="18" fill="none" stroke="currentColor" stroke-width="3"/>
+                            <path d="M15 24 L21 30 L33 17" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </span>
+                    <h3>Clarity over complexity</h3>
+                    <p>Useful feedback should be understandable. We value readable code, clear explanations, and improvements a developer can confidently maintain.</p>
+                </article>
+                <article class="value-card">
+                    <span class="value-icon" aria-hidden="true">
+                        <svg viewBox="0 0 48 48" focusable="false">
+                            <rect x="7" y="8" width="34" height="32" rx="6" fill="none" stroke="currentColor" stroke-width="3"/>
+                            <path d="M14 19 L20 25 L14 31 M25 31 H34" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </span>
+                    <h3>Developers stay in control</h3>
+                    <p>Automation can surface possibilities, but people make the final call. We believe helpful AI should support judgment rather than replace it.</p>
+                </article>
+                <article class="value-card">
+                    <span class="value-icon" aria-hidden="true">
+                        <svg viewBox="0 0 48 48" focusable="false">
+                            <circle cx="12" cy="13" r="5" fill="none" stroke="currentColor" stroke-width="3"/>
+                            <circle cx="36" cy="13" r="5" fill="none" stroke="currentColor" stroke-width="3"/>
+                            <circle cx="24" cy="36" r="5" fill="none" stroke="currentColor" stroke-width="3"/>
+                            <path d="M16 16 L21 31 M32 16 L27 31 M17 13 H31" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+                        </svg>
+                    </span>
+                    <h3>Tools should be accessible</h3>
+                    <p>Whether you're a student or an experienced engineer, practical development tools should invite you to learn, experiment, and improve.</p>
+                </article>
+            </div>
+        </section>
+    </div>
+
+    <section class="repeat-cta" aria-labelledby="about-cta-title">
+        <div>
+            <h2 id="about-cta-title">See the idea in action.</h2>
+            <p>Explore what CodePolisher brings to your development workflow.</p>
+        </div>
+        <a class="button button-accent" href="services.html">Explore our services <span aria-hidden="true">â†’</span></a>
+    </section>
 </main>
-<!-- Shared footer: repeats ownership and contact information so visitors can find it from any page. The email is a clearly marked example for the class project. -->
+<!-- Shared footer: ITS parent-company branding and contact details appear on every page. -->
 <footer class="site-footer">
-    <p>© 2026 ImPerial TeK Solutions · CodePolisher</p>
-    <p>Contact (demo): <a href="mailto:hello@example.com">hello@example.com</a></p>
+    <div class="footer-brand">
+        <img src="img/its-emblem.png" width="70" height="70" alt="ImPerial TeK Solutions metallic crest with a crown above circuit traces.">
+        <div>
+            <strong>ImPerial TeK Solutions</strong>
+            <span>Independent development Â· Creator of CodePolisher</span>
+        </div>
+    </div>
+    <div class="footer-contact">
+        <span class="footer-name">Barry â€œBearâ€ Carrington Â· Founder</span>
+        <a href="mailto:ITSolutions_MGNT@pm.me">ITSolutions_MGNT@pm.me</a>
+        <a href="https://codepolisher.app/">Visit CodePolisher online</a>
+    </div>
+    <div class="footer-bottom">
+        <span>Innovating technology with precision and integrity.</span>
+        <span>Â© 2026 ImPerial TeK Solutions. All rights reserved.</span>
+    </div>
 </footer>
     <!-- Shared script: loaded after the HTML so DOM elements exist before JavaScript accesses them. -->
     <script src="js/script.js"></script>
