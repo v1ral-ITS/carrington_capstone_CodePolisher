@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="560" viewBox="0 0 760 560" role="img" aria-labelledby="workbench-title workbench-desc">
+  <title id="workbench-title">CodePolisher developer workbench</title>
+  <desc id="workbench-desc">A stylized editor displays code on the left and a human-reviewed improvement checklist on the right, highlighting clarity, testing, and developer control.</desc>
+  <defs>
+    <linearGradient id="backdrop" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f1f6ff"/>
+      <stop offset="1" stop-color="#e5efff"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#16376d"/>
+      <stop offset="1" stop-color="#0c234b"/>
+    </linearGradient>
+  </defs>
+  <rect width="760" height="560" rx="28" fill="url(#backdrop)"/>
+  <circle cx="698" cy="87" r="86" fill="#f0c419" opacity=".23"/>
+  <circle cx="69" cy="488" r="101" fill="#0b3d91" opacity=".055"/>
+  <path d="M44 86 H715 M44 471 H715" stroke="#0b3d91" stroke-opacity=".12" stroke-width="2" stroke-dasharray="5 10"/>
+  <rect x="57" y="77" width="646" height="414" rx="24" fill="#0b3d91" opacity=".12"/>
+  <rect x="50" y="68" width="646" height="414" rx="24" fill="url(#panel)"/>
+  <path d="M74 68 H672 Q696 68 696 92 V119 H50 V92 Q50 68 74 68Z" fill="#1a407e"/>
+  <circle cx="79" cy="94" r="6" fill="#f0c419"/>
+  <circle cx="99" cy="94" r="6" fill="#9cb9eb"/>
+  <circle cx="119" cy="94" r="6" fill="#9cb9eb" opacity=".6"/>
+  <text x="154" y="101" font-family="Arial, sans-serif" font-weight="700" font-size="16" fill="#ffffff">its / codepolisher</text>
+  <rect x="78" y="147" width="338" height="290" rx="15" fill="#0a1e3e" stroke="#6484bc" stroke-opacity=".45"/>
+  <rect x="96" y="165" width="121" height="25" rx="6" fill="#254a85"/>
+  <text x="110" y="183" font-family="monospace" font-weight="700" font-size="13" fill="#e5efff">review.py</text>
+  <g font-family="monospace" font-size="16" fill="#e9f1ff">
+    <text x="105" y="229"><tspan fill="#f0c419">def</tspan> improve(code):</text>
+    <text x="123" y="265"><tspan fill="#89d4c0"># Read first</tspan></text>
+    <text x="123" y="301">issues = analyze(code)</text>
+    <text x="123" y="337"><tspan fill="#f0c419">for</tspan> item <tspan fill="#f0c419">in</tspan> issues:</text>
+    <text x="143" y="373">review(item)</text>
+  </g>
+  <path d="M106 404 H282" stroke="#76a2e7" stroke-width="7" stroke-linecap="round" opacity=".45"/>
+  <path d="M107 419 H218" stroke="#76a2e7" stroke-width="7" stroke-linecap="round" opacity=".24"/>
+  <rect x="434" y="147" width="233" height="290" rx="15" fill="#ffffff"/>
+  <text x="455" y="180" font-family="Arial, sans-serif" font-weight="700" font-size="17" fill="#0b3d91">Review checklist</text>
+  <path d="M455 193 H644" stroke="#d9e4f5" stroke-width="2"/>
+  <g font-family="Arial, sans-serif" font-size="15" fill="#1f2933">
+    <circle cx="470" cy="237" r="12" fill="#e8f7ee"/><path d="M464 237 L469 242 L477 232" fill="none" stroke="#24744a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><text x="491" y="243">Readable code</text>
+    <circle cx="470" cy="293" r="12" fill="#e8f7ee"/><path d="M464 293 L469 298 L477 288" fill="none" stroke="#24744a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><text x="491" y="299">Clear reasoning</text>
+    <circle cx="470" cy="349" r="12" fill="#e8f7ee"/><path d="M464 349 L469 354 L477 344" fill="none" stroke="#24744a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><text x="491" y="355">Human approval</text>
+  </g>
+  <rect x="454" y="389" width="193" height="31" rx="8" fill="#fff4bf"/>
+  <text x="550" y="410" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="13" fill="#3c3100">YOU MAKE THE CALL</text>
+  <rect x="231" y="467" width="294" height="50" rx="25" fill="#f0c419"/>
+  <path d="M259 492 L267 500 L283 482" fill="none" stroke="#0b3d91" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="303" y="498" font-family="Arial, sans-serif" font-weight="700" font-size="17" fill="#0b3d91">Built for developers</text>
+</svg>
