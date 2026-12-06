@@ -1,0 +1,17 @@
+MEDIA SOURCES
+
+Video: Original silent workflow explainer composed for this capstone. It is not a live product demonstration.
+Audio: Original introduction script for this capstone, read with FFmpeg's Flite synthetic narrator (not Barry Carrington's recorded voice).
+
+Photos: Illustrative stock images from Unsplash. Not photographs of ImPerial TeK Solutions' own equipment.
+Unsplash License: https://unsplash.com/license
+workflow-1.jpg: https://images.unsplash.com/photo-1498050108023-c5249f4df085
+workflow-2.jpg: https://images.unsplash.com/photo-1558494949-ef010cbdcc31
+workflow-3.jpg: https://images.unsplash.com/photo-1518770660439-4636190af475
+workflow-4.jpg: https://images.unsplash.com/photo-1515879218367-8466d910aaa4
+workflow-5.jpg: https://images.unsplash.com/photo-1484417894907-623942c8ee29
+workflow-6.jpg: https://images.unsplash.com/photo-1461749280684-dccba630e2f6
+workflow-7.jpg: https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5
+workflow-8.jpg: https://images.unsplash.com/photo-1496171367470-9ed9a91ea931
+
+AI assistance: ChatGPT helped draft and comment the HTML and CSS, describe the gallery images, and produce the original explainer and narration. The CSS Grid changes from one column on phones to an editorial layout on larger screens; the HTML figures add captions, and the native players let visitors decide when to play the media.
