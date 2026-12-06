@@ -5,39 +5,156 @@
     <!-- Metadata: UTF-8 supports special characters, viewport enables responsive sizing, and the title identifies the page in browser tabs. -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Services | CodePolisher</title>
+    <title>Automation & Local AI Services | CodePolisher</title>
     <!-- Shared stylesheet: one file keeps layout and brand consistent across all five pages. Google Fonts are optional; CSS provides local fallbacks. -->
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap">
     <link rel="stylesheet" href="css/style.css">
+    <!-- Use the required v3 Play CDN. Disable its global reset so existing pages
+         keep their base styles; the FAQ below still gets Tailwind utilities. -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        if (window.tailwind) {
+            tailwind.config = { corePlugins: { preflight: false } };
+        }
+    </script>
 </head>
 <body>
     <!-- Skip link: keyboard users can bypass repeated navigation and reach the main content directly. -->
     <a class="skip-link" href="#main-content">Skip to main content</a>
 <!-- Shared sticky header: keeps the brand and navigation available while scrolling. The same links on every page make the site predictable. -->
 <header class="site-header">
-    <!-- Placeholder logo: the circle and text identify the brand; linking it home gives visitors a familiar way back. -->
+    <!-- Hand-written CodePolisher / ITS crest SVG is shared across all five pages and saved at img/logo.svg. -->
     <a class="brand" href="index.html" aria-label="CodePolisher home">
-        <svg width="204" height="42" viewBox="0 0 204 42" aria-hidden="true" focusable="false">
-            <circle cx="21" cy="21" r="19" fill="#0b3d91"/>
-            <text x="21" y="27" text-anchor="middle" fill="white" font-size="17" font-weight="700">CP</text>
-            <text x="49" y="27" fill="#0b3d91" font-size="20" font-weight="700">CodePolisher</text>
+        <svg width="278" height="58" viewBox="0 0 278 58" role="img" aria-labelledby="brand-logo-title">
+          <title id="brand-logo-title">CodePolisher by ImPerial TeK Solutions: crowned circuit emblem and wordmark</title>
+          <!-- Five hand-coded shape types: rect, circle, polygon, path, and text. -->
+          <rect x="1" y="1" width="56" height="56" rx="13" fill="#0b284f"/>
+          <circle cx="29" cy="31" r="21" fill="none" stroke="#d4a92d" stroke-width="1.6"/>
+          <circle cx="29" cy="31" r="16.6" fill="none" stroke="#92bcdd" stroke-width="1.25"/>
+          <polygon points="17,17 21,20 24,14 29,19 34,14 37,20 41,17 39,25 19,25" fill="#f0c419"/>
+          <path d="M19 29 V37 L26 44 M39 29 V37 L32 44 M29 27 V44 M21 32 H37 M17 39 H41" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="19" cy="29" r="2.2" fill="#92bcdd"/>
+          <circle cx="39" cy="29" r="2.2" fill="#92bcdd"/>
+          <circle cx="29" cy="44" r="2.2" fill="#f0c419"/>
+          <text x="68" y="28" fill="#0b3d91" font-size="23.5" font-weight="700" font-family="Space Grotesk, Inter, Arial, sans-serif" letter-spacing="-1">Code<tspan fill="#1f2933">Polisher</tspan></text>
+          <text x="69" y="44.5" fill="#465871" font-size="8.25" font-weight="700" font-family="Inter, Arial, sans-serif" letter-spacing="1.15">BY IMPERIAL TEK SOLUTIONS</text>
         </svg>
     </a>
     <!-- Mobile menu control: aria-expanded tells assistive technology whether navigation is open. JavaScript toggles the menu on small screens. -->
-    <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Toggle navigation">☰</button>
+    <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Toggle navigation">&#9776;</button>
     <!-- Shared navigation: relative filenames keep all five pages connected, including when the folder is opened locally. -->
     <nav id="site-nav" aria-label="Main navigation">
         <a href="index.html">Home</a>
         <a href="about.html">About</a>
-        <a href="services.html">Services</a>
+        <a href="services.html" aria-current="page">Services</a>
         <a href="gallery.html">Gallery</a>
         <a href="contact.html">Contact</a>
     </nav>
 </header>
 <!-- Placeholder main: reserves this page for a later capstone milestone. A meaningful heading confirms that the navigation link works. -->
-<main id="main-content" class="placeholder">
-    <h1>Services</h1>
-    <p>This page will be completed in a later capstone assignment.</p>
+<main id="main-content">
+    <!-- The hero gives visitors the page purpose in one heading and one sentence. -->
+    <section class="services-hero" aria-labelledby="services-title">
+        <span class="eyebrow">IMPERIAL TEK SOLUTIONS / ENGINEERING SERVICES</span>
+        <h1 id="services-title">Automation & Local AI Services</h1>
+        <p>I build scripts that cut repetitive work and local AI systems that run on hardware you control.</p>
+    </section>
+
+    <!-- This is ordinary CSS Grid, not Tailwind. The decorative icons are hidden
+         from screen readers because the adjacent headings identify each card. -->
+    <section class="services-shell" aria-labelledby="tools-title">
+        <div class="section-intro">
+            <h2 id="tools-title">What I can build for you</h2>
+            <p>I built CodePolisher to simplify code review and Swarm AI to coordinate local models. Those projects come from the same work I do for other workflows: automating the steps people shouldn’t have to repeat.</p>
+        </div>
+        <div class="services-grid">
+            <!-- Each card pairs one offering with a descriptive next step. -->
+            <article class="service-card">
+                <svg class="service-icon" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                    <path d="M9 6 3 12l6 6m6-12 6 6-6 6"/>
+                </svg>
+                <h3>Automation scripting</h3>
+                <p>Automate repetitive tasks, data handoffs, and system checks with PowerShell, Bash, or Python. Get scripts you can rerun and maintain.</p>
+                <a class="service-link" href="contact.html">Discuss a scripting project <span aria-hidden="true">&rarr;</span></a>
+            </article>
+            <!-- Each card pairs one offering with a descriptive next step. -->
+            <article class="service-card">
+                <svg class="service-icon" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                    <path d="M4 19h16M7 15v-4m5 4V8m5 7V5"/>
+                </svg>
+                <h3>Cross-platform build automation</h3>
+                <p>Make builds and packaging easier to repeat across Windows, Mac, and Linux. Document prerequisites, validate the setup, and catch failures early.</p>
+                <a class="service-link" href="contact.html">Discuss a build workflow <span aria-hidden="true">&rarr;</span></a>
+            </article>
+            <!-- Each card pairs one offering with a descriptive next step. -->
+            <article class="service-card">
+                <svg class="service-icon" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                    <path d="M4 7h11l-3-3m3 3-3 3m8 7H9l3-3m-3 3 3 3"/>
+                </svg>
+                <h3>Local LLM hosting</h3>
+                <p>Run language models on hardware you control. Choose models that fit your system and set up a local endpoint for your apps and tools.</p>
+                <a class="service-link" href="contact.html">Plan a local model setup <span aria-hidden="true">&rarr;</span></a>
+            </article>
+            <!-- Each card pairs one offering with a descriptive next step. -->
+            <article class="service-card">
+                <svg class="service-icon" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                    <path d="M12 22s7-3 7-10V5l-7-3-7 3v7c0 7 7 10 7 10Zm-3-10 2 2 4-4"/>
+                </svg>
+                <h3>Model training and evaluation</h3>
+                <p>Define a task, prepare examples, and measure a baseline. Compare the adapted model with the original to see whether training helped.</p>
+                <a class="service-link" href="contact.html">Discuss model adaptation <span aria-hidden="true">&rarr;</span></a>
+            </article>
+            <!-- Each card pairs one offering with a descriptive next step. -->
+            <article class="service-card">
+                <svg class="service-icon" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                    <path d="M3 12a9 9 0 1 1 3 7M3 5v7h7m2-4v4l3 2"/>
+                </svg>
+                <h3>Multi-model AI workflows</h3>
+                <p>Use Swarm AI to coordinate multiple local models, assigning work by task and choosing a stronger model when a job needs it.</p>
+                <a class="service-link" href="contact.html">Discuss a Swarm AI workflow <span aria-hidden="true">&rarr;</span></a>
+            </article>
+            <!-- Each card pairs one offering with a descriptive next step. -->
+            <article class="service-card">
+                <svg class="service-icon" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                    <path d="M4 5h16v14H4zM7 9l3 3-3 3m5 0h5"/>
+                </svg>
+                <h3>AI-assisted code review</h3>
+                <p>Get a structured first pass on readability, maintainability, and risky patterns. CodePolisher shows how I turned an automation workflow into a developer tool.</p>
+                <a class="service-link" href="https://codepolisher.app/">Explore CodePolisher online <span aria-hidden="true">&rarr;</span></a>
+            </article>
+        </div>
+    </section>
+
+    <!-- TAILWIND SECTION -->
+    <!-- Native details provide keyboard-friendly disclosure. Utility prefixes
+         change spacing and switch the FAQ from one column to two and then three. -->
+    <section aria-labelledby="services-faq-title" class="mx-auto mb-12 max-w-6xl rounded-2xl bg-slate-100 p-5 sm:p-8 md:mb-16 lg:p-12">
+        <h2 id="services-faq-title" class="mb-2 text-2xl font-bold leading-tight text-blue-950 sm:text-3xl">Before we build</h2>
+        <p class="mb-6 text-base text-slate-700">Start with the task, the hardware, and the outcome you want.</p>
+        <div class="grid grid-cols-1 items-start gap-4 md:grid-cols-2 lg:grid-cols-3">
+            <details class="rounded-xl border border-solid border-slate-300 bg-white">
+                <summary class="cursor-pointer rounded-xl px-4 py-3 text-base font-semibold text-blue-950 transition-colors hover:bg-blue-50 hover:text-blue-800 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-800">What’s a good first automation project?</summary>
+                <p class="m-0 px-4 pb-4 text-base text-slate-700">Pick one job you do often with a clear input and expected result. Examples include checking a build environment, renaming files, or collecting logs into a report.</p>
+            </details>
+            <details class="rounded-xl border border-solid border-slate-300 bg-white">
+                <summary class="cursor-pointer rounded-xl px-4 py-3 text-base font-semibold text-blue-950 transition-colors hover:bg-blue-50 hover:text-blue-800 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-800">Can the AI workflow stay local?</summary>
+                <p class="m-0 px-4 pb-4 text-base text-slate-700">Yes, when the models, tools, and storage all run locally. If the workflow needs a hosted service, we can identify what would leave your computer before connecting it.</p>
+            </details>
+            <details class="rounded-xl border border-solid border-slate-300 bg-white">
+                <summary class="cursor-pointer rounded-xl px-4 py-3 text-base font-semibold text-blue-950 transition-colors hover:bg-blue-50 hover:text-blue-800 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-800">Does every task need the largest model?</summary>
+                <p class="m-0 px-4 pb-4 text-base text-slate-700">No. A smaller model can handle routine tasks, and a stronger model can take the cases that need deeper analysis. Test both on your actual work before deciding.</p>
+            </details>
+        </div>
+    </section>
+
+    <!-- The final CTA sends visitors to the site's own Contact page. -->
+    <section class="repeat-cta" aria-labelledby="services-contact-title">
+        <div>
+            <h2 id="services-contact-title">What do you want to automate?</h2>
+            <p>Tell me what you do by hand today, what system it runs on, and what a good result looks like.</p>
+        </div>
+        <a class="button button-accent" href="contact.html">Discuss your project <span aria-hidden="true">&rarr;</span></a>
+    </section>
 </main>
 <!-- Shared footer: repeats ownership and contact information so visitors can find it from any page. The email is a clearly marked example for the class project. -->
 <footer class="site-footer">
