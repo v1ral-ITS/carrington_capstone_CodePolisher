@@ -268,3 +268,44 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--primary); outli
     .site-header { gap: .4rem; }
     .brand svg { width: min(66vw, 232px); }
 }
+/* Services: use existing brand tokens so the new page matches Home and About. */
+.services-hero {
+    padding: clamp(2.75rem, 7vw, 5rem) 1rem;
+    background: linear-gradient(135deg, #edf5ff, var(--surface));
+    text-align: center;
+}
+.services-hero h1 { margin: 0.4rem 0 0.75rem; }
+.services-hero p { margin: 0 auto; max-width: 60ch; }
+.services-shell { max-width: 1200px; margin: 0 auto; padding: clamp(2rem, 6vw, 4rem) clamp(1rem, 4vw, 3rem); }
+
+/* auto-fit adds columns only when another 240px card and its gap fit. */
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 1.25rem;
+}
+
+/* Flex keeps links aligned even when summaries use different amounts of space. */
+.service-card {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    padding: 1.4rem;
+    border: 1px solid #ccd8eb;
+    border-radius: 0.8rem;
+    background: var(--surface);
+    box-shadow: 0 4px 12px rgba(11, 40, 79, 0.08);
+    transition: transform 180ms ease, box-shadow 180ms ease;
+}
+.service-card:hover, .service-card:focus-within {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 24px rgba(11, 40, 79, 0.16);
+}
+.service-icon { padding: 0.55rem; margin-bottom: 1rem; color: #0b284f; background: var(--accent); border-radius: 0.65rem; }
+.service-card h3 { margin-bottom: 0.55rem; }
+.service-link { align-self: flex-start; margin-top: auto; padding-block: 0.5rem; font-weight: 700; text-underline-offset: 0.18em; }
+.service-link:hover { color: #0b284f; }
+@media (prefers-reduced-motion: reduce) {
+    .service-card { transition: none; }
+    .service-card:hover, .service-card:focus-within { transform: none; }
+}
