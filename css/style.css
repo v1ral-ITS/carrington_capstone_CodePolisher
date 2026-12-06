@@ -309,3 +309,57 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--primary); outli
     .service-card { transition: none; }
     .service-card:hover, .service-card:focus-within { transform: none; }
 }
+/* Gallery: use site colors, with the same generous spacing as Services. */
+.gallery-hero {
+    padding: clamp(2.75rem, 7vw, 5rem) 1rem;
+    text-align: center;
+    background: linear-gradient(135deg, #edf5ff, var(--surface));
+}
+.gallery-hero h1 { margin: 0.4rem 0 0.75rem; }
+.gallery-hero p { margin: 0 auto; max-width: 60ch; }
+.gallery-shell { max-width: 1200px; margin-inline: auto; padding: clamp(2rem, 6vw, 4rem) clamp(1rem, 4vw, 3rem); }
+.gallery-media { padding-top: 0; }
+
+/* Bento grid: phones get one column, tablets two, and wide screens
+   twelve tracks. A featured photo spans two normal three-track cards. */
+.gallery-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1rem; }
+.gallery-photo, .gallery-player {
+    min-width: 0;
+    margin: 0;
+    border: 1px solid #ccd8eb;
+    border-radius: 0.8rem;
+    background: var(--surface);
+    box-shadow: 0 4px 12px rgba(11, 40, 79, 0.08);
+}
+.gallery-photo { overflow: hidden; }
+.gallery-photo img {
+    display: block;
+    width: 100%;
+    height: clamp(12rem, 20vw, 16rem);
+    object-fit: cover;
+}
+.gallery-photo figcaption, .gallery-player figcaption { padding: 0.75rem 1rem; color: var(--text); }
+.gallery-credits { margin-top: 1rem; }
+@media (min-width: 640px) {
+    .gallery-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .gallery-photo.feature, .gallery-photo.half:last-child { grid-column: span 2; }
+}
+@media (min-width: 960px) {
+    .gallery-grid { grid-template-columns: repeat(12, minmax(0, 1fr)); }
+    .gallery-photo { grid-column: span 3; }
+    .gallery-photo.wide { grid-column: span 4; }
+    .gallery-photo.feature, .gallery-photo.half, .gallery-photo.half:last-child { grid-column: span 6; }
+}
+
+/* The players fill their cards but never exceed the available width. */
+.gallery-media-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1rem; }
+.gallery-player { padding: clamp(0.8rem, 2vw, 1.25rem); }
+.gallery-player video, .gallery-player audio { display: block; width: 100%; max-width: 100%; }
+.gallery-player video { height: auto; aspect-ratio: 16 / 9; background: #0b284f; border-radius: 0.45rem; }
+.gallery-player figcaption { padding-inline: 0; }
+.gallery-transcript summary { color: var(--primary); font-weight: 700; cursor: pointer; }
+.gallery-transcript summary:focus-visible { outline: 3px solid var(--primary); outline-offset: 4px; }
+.gallery-transcript p { margin: 0.75rem 0 0; }
+@media (min-width: 800px) {
+    .gallery-media-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
