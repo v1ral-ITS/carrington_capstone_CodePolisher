@@ -5,7 +5,7 @@
     <!-- Metadata: UTF-8 supports special characters, viewport enables responsive sizing, and the title identifies the page in browser tabs. -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Gallery | CodePolisher</title>
+    <title>Gallery & Media | CodePolisher</title>
     <!-- Shared stylesheet: one file keeps layout and brand consistent across all five pages. Google Fonts are optional; CSS provides local fallbacks. -->
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap">
     <link rel="stylesheet" href="css/style.css">
@@ -15,29 +15,131 @@
     <a class="skip-link" href="#main-content">Skip to main content</a>
 <!-- Shared sticky header: keeps the brand and navigation available while scrolling. The same links on every page make the site predictable. -->
 <header class="site-header">
-    <!-- Placeholder logo: the circle and text identify the brand; linking it home gives visitors a familiar way back. -->
+    <!-- Hand-written CodePolisher / ITS crest SVG is shared across all five pages and saved at img/logo.svg. -->
     <a class="brand" href="index.html" aria-label="CodePolisher home">
-        <svg width="204" height="42" viewBox="0 0 204 42" aria-hidden="true" focusable="false">
-            <circle cx="21" cy="21" r="19" fill="#0b3d91"/>
-            <text x="21" y="27" text-anchor="middle" fill="white" font-size="17" font-weight="700">CP</text>
-            <text x="49" y="27" fill="#0b3d91" font-size="20" font-weight="700">CodePolisher</text>
+        <svg width="278" height="58" viewBox="0 0 278 58" role="img" aria-labelledby="brand-logo-title">
+          <title id="brand-logo-title">CodePolisher by ImPerial TeK Solutions: crowned circuit emblem and wordmark</title>
+          <!-- Five hand-coded shape types: rect, circle, polygon, path, and text. -->
+          <rect x="1" y="1" width="56" height="56" rx="13" fill="#0b284f"/>
+          <circle cx="29" cy="31" r="21" fill="none" stroke="#d4a92d" stroke-width="1.6"/>
+          <circle cx="29" cy="31" r="16.6" fill="none" stroke="#92bcdd" stroke-width="1.25"/>
+          <polygon points="17,17 21,20 24,14 29,19 34,14 37,20 41,17 39,25 19,25" fill="#f0c419"/>
+          <path d="M19 29 V37 L26 44 M39 29 V37 L32 44 M29 27 V44 M21 32 H37 M17 39 H41" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="19" cy="29" r="2.2" fill="#92bcdd"/>
+          <circle cx="39" cy="29" r="2.2" fill="#92bcdd"/>
+          <circle cx="29" cy="44" r="2.2" fill="#f0c419"/>
+          <text x="68" y="28" fill="#0b3d91" font-size="23.5" font-weight="700" font-family="Space Grotesk, Inter, Arial, sans-serif" letter-spacing="-1">Code<tspan fill="#1f2933">Polisher</tspan></text>
+          <text x="69" y="44.5" fill="#465871" font-size="8.25" font-weight="700" font-family="Inter, Arial, sans-serif" letter-spacing="1.15">BY IMPERIAL TEK SOLUTIONS</text>
         </svg>
     </a>
     <!-- Mobile menu control: aria-expanded tells assistive technology whether navigation is open. JavaScript toggles the menu on small screens. -->
-    <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Toggle navigation">☰</button>
+    <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Toggle navigation">&#9776;</button>
     <!-- Shared navigation: relative filenames keep all five pages connected, including when the folder is opened locally. -->
     <nav id="site-nav" aria-label="Main navigation">
         <a href="index.html">Home</a>
         <a href="about.html">About</a>
         <a href="services.html">Services</a>
-        <a href="gallery.html">Gallery</a>
+        <a href="gallery.html" aria-current="page">Gallery</a>
         <a href="contact.html">Contact</a>
     </nav>
 </header>
 <!-- Placeholder main: reserves this page for a later capstone milestone. A meaningful heading confirms that the navigation link works. -->
-<main id="main-content" class="placeholder">
-    <h1>Gallery</h1>
-    <p>This page will be completed in a later capstone assignment.</p>
+<main id="main-content">
+    <!-- A single page heading introduces the purpose of this gallery. -->
+    <section class="gallery-hero" aria-labelledby="gallery-title">
+        <span class="eyebrow">IMPERIAL TEK SOLUTIONS / MEDIA</span>
+        <h1 id="gallery-title">Gallery & Media</h1>
+        <p>See the ideas behind our automation scripts, CodePolisher, and local-model workflows.</p>
+    </section>
+
+    <!-- Each figure pairs an illustrative stock photo with a visible caption.
+         Alt text describes the image; the caption explains the related work. -->
+    <section class="gallery-shell" aria-labelledby="gallery-photos-title">
+        <div class="section-intro">
+            <h2 id="gallery-photos-title">Inside the workflow</h2>
+            <p>Illustrative photos for the work, from building scripts to running models locally.</p>
+        </div>
+        <div class="gallery-grid">
+            <figure class="gallery-photo feature">
+                <img src="img/gallery/workflow-1.jpg" alt="A laptop showing code on a white desk in front of an external monitor." width="900" height="599">
+                <figcaption>01 · Automate the repetitive steps</figcaption>
+            </figure>
+            <figure class="gallery-photo">
+                <img src="img/gallery/workflow-2.jpg" alt="Server racks with bundles of yellow network cables and green status lights." width="900" height="505" loading="lazy">
+                <figcaption>02 · Host models on local hardware</figcaption>
+            </figure>
+            <figure class="gallery-photo">
+                <img src="img/gallery/workflow-3.jpg" alt="Close-up of a dark circuit board with rectangular chips and copper coils." width="900" height="600" loading="lazy">
+                <figcaption>03 · Fit the workload to the hardware</figcaption>
+            </figure>
+            <figure class="gallery-photo wide">
+                <img src="img/gallery/workflow-4.jpg" alt="Color-coded source code and line numbers on a dark screen." width="900" height="601" loading="lazy">
+                <figcaption>04 · Review one change at a time</figcaption>
+            </figure>
+            <figure class="gallery-photo wide">
+                <img src="img/gallery/workflow-5.jpg" alt="A laptop displaying code beside a small stack of books on a dark desk." width="900" height="506" loading="lazy">
+                <figcaption>05 · Document the steps that matter</figcaption>
+            </figure>
+            <figure class="gallery-photo wide">
+                <img src="img/gallery/workflow-6.jpg" alt="Angled close-up of a dark editor with highlighted source code." width="900" height="601" loading="lazy">
+                <figcaption>06 · Test and refine the scripts</figcaption>
+            </figure>
+            <figure class="gallery-photo half">
+                <img src="img/gallery/workflow-7.jpg" alt="Vertical streams of green characters on a black background." width="900" height="600" loading="lazy">
+                <figcaption>07 · Make output easier to interpret</figcaption>
+            </figure>
+            <figure class="gallery-photo half">
+                <img src="img/gallery/workflow-8.jpg" alt="A desktop monitor, a laptop, and a drawing tablet arranged together on a desk." width="900" height="600" loading="lazy">
+                <figcaption>08 · Build for different workstations</figcaption>
+            </figure>
+        </div>
+        <p class="gallery-credits"><a href="media/sources.txt">View photo and media credits</a></p>
+    </section>
+
+    <!-- Native controls make both players keyboard accessible. Metadata loads
+         up front, but playback always starts only when the visitor requests it. -->
+    <section class="gallery-shell gallery-media" aria-labelledby="gallery-media-title">
+        <div class="section-intro">
+            <h2 id="gallery-media-title">Watch and listen</h2>
+            <p>Two short introductions to the projects and what they do.</p>
+        </div>
+        <div class="gallery-media-grid">
+            <figure class="gallery-player">
+                <h3 id="workflow-video-title">Watch: From script to Swarm AI</h3>
+                <video controls preload="metadata" playsinline width="960" height="540"
+                       poster="media/workflow-poster.jpg" aria-labelledby="workflow-video-title" aria-describedby="workflow-video-desc">
+                    <source src="media/workflow-overview.mp4" type="video/mp4">
+                    Your browser does not support embedded video.
+                    <a href="media/workflow-overview.mp4">Download the workflow overview video</a>.
+                </video>
+                <figcaption id="workflow-video-desc">A silent 15-second explainer: script a repeated task, review findings with CodePolisher, then match local models to tasks with Swarm AI.</figcaption>
+            </figure>
+            <figure class="gallery-player">
+                <h3 id="studio-audio-title">Listen: A short studio introduction</h3>
+                <audio controls preload="metadata" aria-labelledby="studio-audio-title" aria-describedby="studio-audio-desc">
+                    <source src="media/studio-intro.mp3" type="audio/mpeg">
+                    Your browser does not support embedded audio.
+                    <a href="media/studio-intro.mp3">Download the studio introduction audio</a>.
+                </audio>
+                <figcaption id="studio-audio-desc">A short synthetic narration about automation, CodePolisher, and Swarm AI.
+                <!-- The transcript is visible on demand and contains the spoken text. -->
+                <details class="gallery-transcript">
+                    <summary>Read the studio introduction transcript</summary>
+                    <p>At Imperial Tech Solutions, I build automation that takes repetitive work off your hands. CodePolisher helps with a first pass on code review. Swarm AI coordinates local models so you can choose the right one for each task.</p>
+                </details>
+                </figcaption>
+            </figure>
+        </div>
+    </section>
+
+    <!-- Reuse the existing site CTA styles and link back to the services. -->
+    <section class="repeat-cta" aria-labelledby="gallery-next-title">
+        <div>
+            <h2 id="gallery-next-title">Bring a workflow of your own</h2>
+            <p>Explore where scripting and local AI can take work off your plate.</p>
+        </div>
+        <a class="button button-accent" href="services.html">Explore automation and AI services</a>
+    </section>
 </main>
 <!-- Shared footer: repeats ownership and contact information so visitors can find it from any page. The email is a clearly marked example for the class project. -->
 <footer class="site-footer">
